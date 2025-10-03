@@ -1,2 +1,2 @@
-# Secret-Number-Game
-My first project after learning JS.
+# Jogo-Numero-Secreto
+Meu primeiro projeto utilizando JS através do curso da Alura em JS
